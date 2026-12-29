@@ -112,35 +112,38 @@
       font-size: 12px;
     }
 
-    .works {
+    /* 가로형 대표 일러스트 */
+    .featured-works {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 22px;
+      grid-template-columns: 1fr;
+      gap: 38px;
     }
 
     .work-card {
       display: block;
+      min-width: 0;
     }
 
     .work-image {
-      aspect-ratio: 4 / 5;
+      width: 100%;
       background: #24262b;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #777;
-      font-size: 12px;
-      letter-spacing: 2px;
-      transition: 0.3s;
       overflow: hidden;
+      position: relative;
     }
 
-    .work-card:hover .work-image {
-      background: #30333a;
+    .work-image img {
+      display: block;
+      width: 100%;
+      height: auto;
+      transition: transform 0.5s ease;
+    }
+
+    .work-card:hover .work-image img {
+      transform: scale(1.025);
     }
 
     .work-info {
-      padding: 14px 0 25px;
+      padding: 14px 0 10px;
     }
 
     .work-info h3 {
@@ -152,6 +155,28 @@
       color: #777;
       font-size: 11px;
       margin-top: 5px;
+      letter-spacing: 1px;
+    }
+
+    /* 전신 및 세로형 작품 */
+    .sub-works {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+      margin-top: 55px;
+    }
+
+    .sub-works .work-image img {
+      width: 100%;
+      height: auto;
+    }
+
+    .sub-heading {
+      margin-top: 70px;
+      margin-bottom: 25px;
+      color: #aaa;
+      font-size: 12px;
+      letter-spacing: 3px;
     }
 
     .about-text {
@@ -196,7 +221,7 @@
         padding: 65px 6%;
       }
 
-      .works {
+      .sub-works {
         grid-template-columns: 1fr;
       }
     }
@@ -215,6 +240,7 @@
   </header>
 
   <main>
+
     <section class="hero">
       <div class="eyebrow">ILLUSTRATOR / CHARACTER ARTIST</div>
       <h1>GUNO<br>PORTFOLIO.</h1>
@@ -222,44 +248,122 @@
     </section>
 
     <section class="section" id="works">
+
       <div class="section-heading">
         <h2>SELECTED WORKS</h2>
-        <span>01 — 04</span>
+        <span>01 — 10</span>
       </div>
 
-      <div class="works">
-        <a class="work-card" href="#contact">
-          <div class="work-image">ARTWORK 01</div>
+      <div class="featured-works">
+
+        <a class="work-card" href="images/1.jpg" target="_blank">
+          <div class="work-image">
+            <img src="images/1.jpg" alt="Artwork 01">
+          </div>
           <div class="work-info">
-            <h3>Character Illustration</h3>
-            <p>CHARACTER ART / 2026</p>
+            <h3>Illustration 01</h3>
+            <p>ILLUSTRATION / 2026</p>
           </div>
         </a>
 
-        <a class="work-card" href="#contact">
-          <div class="work-image">ARTWORK 02</div>
+        <a class="work-card" href="images/2.jpg" target="_blank">
+          <div class="work-image">
+            <img src="images/2.jpg" alt="Artwork 02">
+          </div>
           <div class="work-info">
-            <h3>RE : SPONSE</h3>
-            <p>PERSONAL PROJECT / 2026</p>
+            <h3>Illustration 02</h3>
+            <p>ILLUSTRATION / 2026</p>
           </div>
         </a>
 
-        <a class="work-card" href="#contact">
-          <div class="work-image">ARTWORK 03</div>
+        <a class="work-card" href="images/3.jpg" target="_blank">
+          <div class="work-image">
+            <img src="images/3.jpg" alt="Artwork 03">
+          </div>
           <div class="work-info">
-            <h3>Character Design</h3>
+            <h3>Illustration 03</h3>
+            <p>ILLUSTRATION / 2026</p>
+          </div>
+        </a>
+
+        <a class="work-card" href="images/4.jpg" target="_blank">
+          <div class="work-image">
+            <img src="images/4.jpg" alt="Artwork 04">
+          </div>
+          <div class="work-info">
+            <h3>Illustration 04</h3>
+            <p>ILLUSTRATION / 2026</p>
+          </div>
+        </a>
+
+      </div>
+
+      <div class="sub-heading">CHARACTER & OTHER WORKS</div>
+
+      <div class="sub-works">
+
+        <a class="work-card" href="images/5.jpg" target="_blank">
+          <div class="work-image">
+            <img src="images/5.jpg" alt="Character Artwork 05">
+          </div>
+          <div class="work-info">
+            <h3>Character 05</h3>
             <p>CHARACTER ART</p>
           </div>
         </a>
 
-        <a class="work-card" href="#contact">
-          <div class="work-image">ARTWORK 04</div>
+        <a class="work-card" href="images/6.jpg" target="_blank">
+          <div class="work-image">
+            <img src="images/6.jpg" alt="Character Artwork 06">
+          </div>
           <div class="work-info">
-            <h3>Illustration</h3>
+            <h3>Character 06</h3>
+            <p>CHARACTER ART</p>
+          </div>
+        </a>
+
+        <a class="work-card" href="images/7.jpg" target="_blank">
+          <div class="work-image">
+            <img src="images/7.jpg" alt="Artwork 07">
+          </div>
+          <div class="work-info">
+            <h3>Artwork 07</h3>
             <p>PERSONAL WORK</p>
           </div>
         </a>
+
+        <a class="work-card" href="images/8.jpg" target="_blank">
+          <div class="work-image">
+            <img src="images/8.jpg" alt="Artwork 08">
+          </div>
+          <div class="work-info">
+            <h3>Artwork 08</h3>
+            <p>PERSONAL WORK</p>
+          </div>
+        </a>
+
+        <a class="work-card" href="images/9.jpg" target="_blank">
+          <div class="work-image">
+            <img src="images/9.jpg" alt="Artwork 09">
+          </div>
+          <div class="work-info">
+            <h3>Artwork 09</h3>
+            <p>PERSONAL WORK</p>
+          </div>
+        </a>
+
+        <a class="work-card" href="images/10.jpg" target="_blank">
+          <div class="work-image">
+            <img src="images/10.jpg" alt="Artwork 10">
+          </div>
+          <div class="work-info">
+            <h3>Artwork 10</h3>
+            <p>PERSONAL WORK</p>
+          </div>
+        </a>
+
       </div>
+
     </section>
 
     <section class="section" id="about">
@@ -288,6 +392,7 @@
         EMAIL ↗
       </a>
     </section>
+
   </main>
 
   <footer>
