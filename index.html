@@ -4,6 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>GUNO. | Illustrator & Character Artist</title>
   <meta name="description" content="GUNO's illustration and character art portfolio.">
 
@@ -91,6 +92,7 @@
 
     .section {
       padding: 90px 8%;
+      scroll-margin-top: 80px;
     }
 
     .section-heading {
@@ -112,10 +114,18 @@
       font-size: 12px;
     }
 
+    /* 가로형 일러스트 */
     .works {
       display: grid;
       grid-template-columns: 1fr;
       gap: 38px;
+    }
+
+    /* 캐릭터 전신 일러스트 */
+    .character-works {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px 22px;
     }
 
     .work-card {
@@ -186,8 +196,8 @@
       }
 
       nav {
-        gap: 12px;
-        font-size: 10px;
+        gap: 10px;
+        font-size: 9px;
       }
 
       .hero {
@@ -198,16 +208,24 @@
       .section {
         padding: 65px 6%;
       }
+
+      .character-works {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 22px 14px;
+      }
     }
   </style>
 </head>
 
 <body>
 
+  <!-- 상단 메뉴 -->
   <header>
     <a href="#" class="logo">GUNO.</a>
+
     <nav>
       <a href="#works">WORKS</a>
+      <a href="#character">CHARACTER</a>
       <a href="#about">ABOUT</a>
       <a href="#contact">CONTACT</a>
     </nav>
@@ -215,22 +233,25 @@
 
   <main>
 
+    <!-- 메인 화면 -->
     <section class="hero">
       <div class="eyebrow">ILLUSTRATOR / CHARACTER ARTIST</div>
       <h1>GUNO<br>PORTFOLIO.</h1>
       <p>SELECTED WORKS · 2024 — 2026</p>
     </section>
 
+    <!-- 가로형 일러스트 10장 -->
     <section class="section" id="works">
 
       <div class="section-heading">
-        <h2>SELECTED WORKS</h2>
+        <h2>ILLUSTRATION</h2>
         <span>01 — 10</span>
       </div>
 
       <div class="works">
 
-        <a class="work-card" href="images/2.jpg" target="_blank">
+        <!-- 기존 2번 -->
+        <a class="work-card" href="images/2.jpg" target="_blank" rel="noopener noreferrer">
           <div class="work-image">
             <img src="images/2.jpg" alt="Illustration 01">
           </div>
@@ -240,7 +261,8 @@
           </div>
         </a>
 
-        <a class="work-card" href="images/1.jpg" target="_blank">
+        <!-- 기존 1번 -->
+        <a class="work-card" href="images/1.jpg" target="_blank" rel="noopener noreferrer">
           <div class="work-image">
             <img src="images/1.jpg" alt="Illustration 02">
           </div>
@@ -250,7 +272,7 @@
           </div>
         </a>
 
-        <a class="work-card" href="images/3.jpg" target="_blank">
+        <a class="work-card" href="images/3.jpg" target="_blank" rel="noopener noreferrer">
           <div class="work-image">
             <img src="images/3.jpg" alt="Illustration 03">
           </div>
@@ -260,7 +282,7 @@
           </div>
         </a>
 
-        <a class="work-card" href="images/4.jpg" target="_blank">
+        <a class="work-card" href="images/4.jpg" target="_blank" rel="noopener noreferrer">
           <div class="work-image">
             <img src="images/4.jpg" alt="Illustration 04">
           </div>
@@ -270,7 +292,7 @@
           </div>
         </a>
 
-        <a class="work-card" href="images/5.jpg" target="_blank">
+        <a class="work-card" href="images/5.jpg" target="_blank" rel="noopener noreferrer">
           <div class="work-image">
             <img src="images/5.jpg" alt="Illustration 05">
           </div>
@@ -280,7 +302,7 @@
           </div>
         </a>
 
-        <a class="work-card" href="images/6.jpg" target="_blank">
+        <a class="work-card" href="images/6.jpg" target="_blank" rel="noopener noreferrer">
           <div class="work-image">
             <img src="images/6.jpg" alt="Illustration 06">
           </div>
@@ -290,7 +312,7 @@
           </div>
         </a>
 
-        <a class="work-card" href="images/7.jpg" target="_blank">
+        <a class="work-card" href="images/7.jpg" target="_blank" rel="noopener noreferrer">
           <div class="work-image">
             <img src="images/7.jpg" alt="Illustration 07">
           </div>
@@ -300,7 +322,7 @@
           </div>
         </a>
 
-        <a class="work-card" href="images/8.jpg" target="_blank">
+        <a class="work-card" href="images/8.jpg" target="_blank" rel="noopener noreferrer">
           <div class="work-image">
             <img src="images/8.jpg" alt="Illustration 08">
           </div>
@@ -310,7 +332,7 @@
           </div>
         </a>
 
-        <a class="work-card" href="images/9.jpg" target="_blank">
+        <a class="work-card" href="images/9.jpg" target="_blank" rel="noopener noreferrer">
           <div class="work-image">
             <img src="images/9.jpg" alt="Illustration 09">
           </div>
@@ -320,7 +342,7 @@
           </div>
         </a>
 
-        <a class="work-card" href="images/10.jpg" target="_blank">
+        <a class="work-card" href="images/10.jpg" target="_blank" rel="noopener noreferrer">
           <div class="work-image">
             <img src="images/10.jpg" alt="Illustration 10">
           </div>
@@ -331,34 +353,105 @@
         </a>
 
       </div>
-
     </section>
 
+    <!-- 캐릭터 전신 일러스트 5장 -->
+    <section class="section" id="character">
+
+      <div class="section-heading">
+        <h2>CHARACTER</h2>
+        <span>01 — 05</span>
+      </div>
+
+      <div class="character-works">
+
+        <a class="work-card" href="images/character1.jpg" target="_blank" rel="noopener noreferrer">
+          <div class="work-image">
+            <img src="images/character1.jpg" alt="Character 01">
+          </div>
+          <div class="work-info">
+            <h3>Character</h3>
+            <p>CHARACTER / 2026</p>
+          </div>
+        </a>
+
+        <a class="work-card" href="images/character2.jpg" target="_blank" rel="noopener noreferrer">
+          <div class="work-image">
+            <img src="images/character2.jpg" alt="Character 02">
+          </div>
+          <div class="work-info">
+            <h3>Character</h3>
+            <p>CHARACTER / 2026</p>
+          </div>
+        </a>
+
+        <a class="work-card" href="images/character3.jpg" target="_blank" rel="noopener noreferrer">
+          <div class="work-image">
+            <img src="images/character3.jpg" alt="Character 03">
+          </div>
+          <div class="work-info">
+            <h3>Character</h3>
+            <p>CHARACTER / 2026</p>
+          </div>
+        </a>
+
+        <a class="work-card" href="images/character4.jpg" target="_blank" rel="noopener noreferrer">
+          <div class="work-image">
+            <img src="images/character4.jpg" alt="Character 04">
+          </div>
+          <div class="work-info">
+            <h3>Character</h3>
+            <p>CHARACTER / 2026</p>
+          </div>
+        </a>
+
+        <a class="work-card" href="images/character5.jpg" target="_blank" rel="noopener noreferrer">
+          <div class="work-image">
+            <img src="images/character5.jpg" alt="Character 05">
+          </div>
+          <div class="work-info">
+            <h3>Character</h3>
+            <p>CHARACTER / 2026</p>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- 소개 -->
     <section class="section" id="about">
+
       <div class="section-heading">
         <h2>ABOUT</h2>
         <span>INTRODUCTION</span>
       </div>
+
       <p class="about-text">
         Hello, I'm GUNO.<br>
         An illustrator focusing on character art
         and game illustrations.<br>
         Welcome to my portfolio.
       </p>
+
     </section>
 
+    <!-- 연락처 -->
     <section class="section" id="contact">
+
       <div class="section-heading">
         <h2>CONTACT</h2>
         <span>GET IN TOUCH</span>
       </div>
+
       <p class="about-text">
         For commissions and business inquiries,
         feel free to contact me.
       </p>
+
       <a class="contact-link" href="mailto:YOUR_EMAIL@example.com">
         EMAIL ↗
       </a>
+
     </section>
 
   </main>
