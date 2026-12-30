@@ -113,14 +113,14 @@
       font-size: 12px;
     }
 
-    /* 가로형 일러스트 2열 */
+    /* 가로형 일러스트 2열 배치 */
     .works {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 30px 24px;
     }
 
-    /* 캐릭터 전신 일러스트 3열 */
+    /* 캐릭터 전신 일러스트 3열 배치 */
     .character-works {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -139,7 +139,7 @@
       position: relative;
     }
 
-    /* 가로 일러스트 썸네일 */
+    /* 가로 일러스트 썸네일 비율 */
     .works .work-image {
       aspect-ratio: 16 / 9;
     }
@@ -156,7 +156,7 @@
       transform: scale(1.025);
     }
 
-    /* 캐릭터 프레임 크기 통일 */
+    /* 캐릭터 이미지 프레임 크기 통일 */
     .character-works .work-image {
       aspect-ratio: 3 / 4;
       display: flex;
@@ -222,6 +222,7 @@
       justify-content: space-between;
     }
 
+    /* 모바일 화면 */
     @media (max-width: 600px) {
       header {
         padding: 18px 5%;
@@ -241,11 +242,13 @@
         padding: 60px 6%;
       }
 
+      /* 모바일에서는 가로 일러스트 1열 */
       .works {
         grid-template-columns: 1fr;
         gap: 24px;
       }
 
+      /* 모바일 캐릭터 2열 */
       .character-works {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 22px 14px;
@@ -256,6 +259,7 @@
 
 <body>
 
+  <!-- 상단 메뉴 -->
   <header>
     <a href="#" class="logo">GUNO.</a>
 
@@ -273,7 +277,7 @@
     <section class="hero">
       <div class="eyebrow">ILLUSTRATOR / CHARACTER ARTIST</div>
       <h1>GUNO<br>PORTFOLIO.</h1>
-      <p>SELECTED WORKS · 2024 — 2026</p>
+      <p>SELECTED WORKS · 2026</p>
     </section>
 
     <!-- 일러스트 10장 -->
@@ -483,19 +487,32 @@
       </p>
 
       <div class="contact-links">
-        <a class="contact-link" href="mailto:guno9no@gmail.com">
-          EMAIL · guno9no@gmail.com ↗
-        </a>
 
-        <a class="contact-link" href="https://x.com/guno9no" target="_blank" rel="noopener noreferrer">
+        <span class="contact-link">
+          EMAIL · guno9no@gmail.com
+        </span>
+
+        <a class="contact-link"
+           href="https://x.com/guno9no"
+           target="_blank"
+           rel="noopener noreferrer">
           X · @guno9no ↗
         </a>
+
+        <a class="contact-link"
+           href="https://crepe.cm/ko/@GUNO"
+           target="_blank"
+           rel="noopener noreferrer">
+          COMMISSION · CREPE ↗
+        </a>
+
       </div>
 
     </section>
 
   </main>
 
+  <!-- 하단 -->
   <footer>
     <span>© 2026 GUNO.</span>
     <span>ILLUSTRATION PORTFOLIO</span>
